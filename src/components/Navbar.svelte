@@ -13,7 +13,9 @@
 	<div class="flex md:gap-6 text-center">
 		<a href="/bond">Bond Calculator</a>
 		<a href="/blender">Blender Calculator</a>
-		<a href="/beesmas">Beesmas Countdown</a>
+		<a href="https://github.com/Jgrtowy/BSSTools" rel="noreferrer noopener" target="_blank"
+			>Repository</a
+		>
 	</div>
 </nav>
 
